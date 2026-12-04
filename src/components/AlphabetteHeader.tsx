@@ -570,7 +570,7 @@ export const AlphabetteHeader: React.FC<AlphabetteHeaderProps> = ({
               {activeModal === 'subscription' && (
                 <div className="space-y-4">
                   <p className="leading-relaxed">
-                    Lancement de l’abonnement payant le <strong>7 mai</strong> au tarif unique de <strong className="text-amber-600 dark:text-amber-400">15 € / an</strong> par application.
+                    Début de l’abonnement payant le <strong> 7 mai 2027</strong> au tarif unique de <strong className="text-amber-600 dark:text-amber-400">15 € / an</strong> par application.
                   </p>
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                     <div className="p-4 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-900/60">
