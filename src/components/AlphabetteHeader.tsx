@@ -570,10 +570,7 @@ export const AlphabetteHeader: React.FC<AlphabetteHeaderProps> = ({
               {activeModal === 'subscription' && (
                 <div className="space-y-4">
                   <p className="leading-relaxed">
-                    Lancement de l’abonnement payant le <strong>7 mai</strong> au tarif de{' '}
-                    <strong className="text-amber-600 dark:text-amber-400">15 € / an</strong> pour une appli, ou{' '}
-                    <strong className="text-amber-600 dark:text-amber-400">40 € / an</strong> pour toutes les applis de
-                    l’écosystème Alphabette.
+                    Lancement de l’abonnement payant le <strong>7 mai</strong> au tarif unique de <strong className="text-amber-600 dark:text-amber-400">15 € / an</strong> par application.
                   </p>
                   <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
                     <div className="p-4 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-900/60">
@@ -583,15 +580,6 @@ export const AlphabetteHeader: React.FC<AlphabetteHeaderProps> = ({
                       </div>
                       <p className="text-[13px] text-slate-600 dark:text-slate-400 mt-1">
                         Accès complet et synchronisation locale sur votre appli préférée.
-                      </p>
-                    </div>
-                    <div className="p-4 rounded-xl border border-amber-500/60 bg-amber-500/10">
-                      <div className="font-bold text-[15px]">Suite Complète</div>
-                      <div className="text-[22px] font-extrabold text-amber-600 dark:text-amber-400 mt-1 tabular-nums">
-                        40 € / an
-                      </div>
-                      <p className="text-[13px] text-slate-600 dark:text-slate-400 mt-1">
-                        Accès illimité à toutes les applis Alphabette sans aucune publicité.
                       </p>
                     </div>
                   </div>
