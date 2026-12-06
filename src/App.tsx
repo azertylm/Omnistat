@@ -30,7 +30,7 @@ import {
   saveRemoteSyncConfig,
 } from './services/githubSync';
 import { localDb } from './storage/localDb';
-import { AlphabetteHeader } from './components/AlphabetteHeader';
+
 import { ControlBar } from './components/ControlBar';
 import { RankingView } from './components/RankingView';
 import { EvolutionView } from './components/EvolutionView';
@@ -445,33 +445,7 @@ export default function App() {
 
   return (
     <div className="min-h-screen flex flex-col bg-[#F8FAFC] text-[#0F172A] dark:bg-[#090D16] dark:text-[#F8FAFC]">
-      {/* DOUBLE BARRE ALPHABETTE FIXE */}
-      <AlphabetteHeader
-        theme={theme}
-        onToggleTheme={() => setTheme((t) => (t === 'dark' ? 'light' : 'dark'))}
-        bigMode={bigMode}
-        onToggleBigMode={() => setBigMode((b) => !b)}
-        simpleMode={simpleMode}
-        onToggleSimpleMode={() => {
-          setSimpleMode((prev) => {
-            const next = !prev;
-            if (next) setBigMode(true);
-            notify(
-              next
-                ? 'Mode simple activé : affichage agrandi et contrôles épurés.'
-                : 'Mode simple désactivé : tous les réglages experts sont visibles.',
-              'info',
-            );
-            return next;
-          });
-        }}
-        onResetHome={() => {
-          setActiveTab('ranking');
-          setModalEntityId(null);
-        }}
-        onNotify={notify}
-        getSpeechText={getSpeechText}
-      />
+
 
       {/* BARRE DE CONTRÔLE GLOBALE OMNISTATS */}
       <ControlBar
