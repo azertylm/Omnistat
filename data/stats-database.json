@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "lastUpdated": "2026-12-24T10:51:25.128Z",
+  "lastUpdated": "2026-12-25T10:59:27.942Z",
   "activeSeason": "2026-2027",
   "totalRecords": 272,
   "sportsCovered": [
@@ -13,29 +13,29 @@
     "jolpica-f1": {
       "status": "ok",
       "fetchedCount": 78,
-      "updatedAt": "2026-12-24T10:51:14.817Z"
+      "updatedAt": "2026-12-25T10:59:18.654Z"
     },
     "thesportsdb": {
       "status": "error",
       "error": "HTTP 403 sur https://www.thesportsdb.com/api/v1/json/3/lookuptable.php?l=4328&s=2026-2027",
-      "updatedAt": "2026-12-24T10:51:19.432Z"
+      "updatedAt": "2026-12-25T10:59:23.210Z"
     },
     "nhl-api": {
       "status": "ok",
       "fetchedCount": 32,
-      "updatedAt": "2026-12-24T10:51:19.527Z"
+      "updatedAt": "2026-12-25T10:59:23.315Z"
     },
     "api-sports": {
       "status": "error",
       "error": "UEFA Champions League: Your account is suspended, check on https://dashboard.api-football.com. | Premier League: Your account is suspended, check on https://dashboard.api-football.com. | Ligue 1: Your account is suspended, check on https://dashboard.api-football.com.",
-      "updatedAt": "2026-12-24T10:51:25.122Z"
+      "updatedAt": "2026-12-25T10:59:27.934Z"
     }
   },
   "records": [
     {
       "id": "nhl_2026_hockey_club_edmonton_oilers",
       "year": 2027,
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "sport": "hockey",
       "competition": "NHL",
       "tier": 1,
@@ -64,7 +64,7 @@
     {
       "id": "nhl_2026_hockey_club_carolina_hurricanes",
       "year": 2027,
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "sport": "hockey",
       "competition": "NHL",
       "tier": 1,
@@ -93,7 +93,7 @@
     {
       "id": "nhl_2026_hockey_club_minnesota_wild",
       "year": 2027,
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "sport": "hockey",
       "competition": "NHL",
       "tier": 1,
@@ -122,7 +122,7 @@
     {
       "id": "nhl_2026_hockey_club_new_jersey_devils",
       "year": 2027,
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "sport": "hockey",
       "competition": "NHL",
       "tier": 1,
@@ -151,7 +151,7 @@
     {
       "id": "nhl_2026_hockey_club_ottawa_senators",
       "year": 2027,
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "sport": "hockey",
       "competition": "NHL",
       "tier": 1,
@@ -180,7 +180,7 @@
     {
       "id": "nhl_2026_hockey_club_colorado_avalanche",
       "year": 2027,
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "sport": "hockey",
       "competition": "NHL",
       "tier": 1,
@@ -209,7 +209,7 @@
     {
       "id": "nhl_2026_hockey_club_vegas_golden_knights",
       "year": 2027,
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "sport": "hockey",
       "competition": "NHL",
       "tier": 1,
@@ -238,7 +238,7 @@
     {
       "id": "nhl_2026_hockey_club_florida_panthers",
       "year": 2027,
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "sport": "hockey",
       "competition": "NHL",
       "tier": 1,
@@ -267,7 +267,7 @@
     {
       "id": "nhl_2026_hockey_club_dallas_stars",
       "year": 2027,
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "sport": "hockey",
       "competition": "NHL",
       "tier": 1,
@@ -296,7 +296,7 @@
     {
       "id": "nhl_2026_hockey_club_nashville_predators",
       "year": 2027,
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "sport": "hockey",
       "competition": "NHL",
       "tier": 1,
@@ -325,7 +325,7 @@
     {
       "id": "nhl_2026_hockey_club_st_louis_blues",
       "year": 2027,
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "sport": "hockey",
       "competition": "NHL",
       "tier": 1,
@@ -354,7 +354,7 @@
     {
       "id": "nhl_2026_hockey_club_tampa_bay_lightning",
       "year": 2027,
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "sport": "hockey",
       "competition": "NHL",
       "tier": 1,
@@ -383,7 +383,7 @@
     {
       "id": "nhl_2026_hockey_club_utah_mammoth",
       "year": 2027,
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "sport": "hockey",
       "competition": "NHL",
       "tier": 1,
@@ -412,7 +412,7 @@
     {
       "id": "nhl_2026_hockey_club_montreal_canadiens",
       "year": 2027,
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "sport": "hockey",
       "competition": "NHL",
       "tier": 1,
@@ -441,7 +441,7 @@
     {
       "id": "nhl_2026_hockey_club_buffalo_sabres",
       "year": 2027,
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "sport": "hockey",
       "competition": "NHL",
       "tier": 1,
@@ -470,7 +470,7 @@
     {
       "id": "nhl_2026_hockey_club_new_york_islanders",
       "year": 2027,
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "sport": "hockey",
       "competition": "NHL",
       "tier": 1,
@@ -499,7 +499,7 @@
     {
       "id": "nhl_2026_hockey_club_winnipeg_jets",
       "year": 2027,
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "sport": "hockey",
       "competition": "NHL",
       "tier": 1,
@@ -528,7 +528,7 @@
     {
       "id": "nhl_2026_hockey_club_new_york_rangers",
       "year": 2027,
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "sport": "hockey",
       "competition": "NHL",
       "tier": 1,
@@ -557,7 +557,7 @@
     {
       "id": "nhl_2026_hockey_club_san_jose_sharks",
       "year": 2027,
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "sport": "hockey",
       "competition": "NHL",
       "tier": 1,
@@ -586,7 +586,7 @@
     {
       "id": "nhl_2026_hockey_club_boston_bruins",
       "year": 2027,
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "sport": "hockey",
       "competition": "NHL",
       "tier": 1,
@@ -615,7 +615,7 @@
     {
       "id": "nhl_2026_hockey_club_anaheim_ducks",
       "year": 2027,
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "sport": "hockey",
       "competition": "NHL",
       "tier": 1,
@@ -644,7 +644,7 @@
     {
       "id": "nhl_2026_hockey_club_washington_capitals",
       "year": 2027,
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "sport": "hockey",
       "competition": "NHL",
       "tier": 1,
@@ -673,7 +673,7 @@
     {
       "id": "nhl_2026_hockey_club_seattle_kraken",
       "year": 2027,
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "sport": "hockey",
       "competition": "NHL",
       "tier": 1,
@@ -702,7 +702,7 @@
     {
       "id": "nhl_2026_hockey_club_columbus_blue_jackets",
       "year": 2027,
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "sport": "hockey",
       "competition": "NHL",
       "tier": 1,
@@ -731,7 +731,7 @@
     {
       "id": "nhl_2026_hockey_club_philadelphia_flyers",
       "year": 2027,
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "sport": "hockey",
       "competition": "NHL",
       "tier": 1,
@@ -760,7 +760,7 @@
     {
       "id": "nhl_2026_hockey_club_los_angeles_kings",
       "year": 2027,
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "sport": "hockey",
       "competition": "NHL",
       "tier": 1,
@@ -789,7 +789,7 @@
     {
       "id": "nhl_2026_hockey_club_detroit_red_wings",
       "year": 2027,
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "sport": "hockey",
       "competition": "NHL",
       "tier": 1,
@@ -818,7 +818,7 @@
     {
       "id": "nhl_2026_hockey_club_pittsburgh_penguins",
       "year": 2027,
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "sport": "hockey",
       "competition": "NHL",
       "tier": 1,
@@ -847,7 +847,7 @@
     {
       "id": "nhl_2026_hockey_club_calgary_flames",
       "year": 2027,
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "sport": "hockey",
       "competition": "NHL",
       "tier": 1,
@@ -876,7 +876,7 @@
     {
       "id": "nhl_2026_hockey_club_toronto_maple_leafs",
       "year": 2027,
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "sport": "hockey",
       "competition": "NHL",
       "tier": 1,
@@ -905,7 +905,7 @@
     {
       "id": "nhl_2026_hockey_club_chicago_blackhawks",
       "year": 2027,
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "sport": "hockey",
       "competition": "NHL",
       "tier": 1,
@@ -934,7 +934,7 @@
     {
       "id": "nhl_2026_hockey_club_vancouver_canucks",
       "year": 2027,
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "sport": "hockey",
       "competition": "NHL",
       "tier": 1,
